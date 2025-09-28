@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car-Dealer</title>
+    <link rel="shortcut icon" href="img/Untitled-2.ico" type="image/x-icon">
+    <link rel="stylesheet" href="bootstrap-5.2.0-beta1-dist/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <script src="bootstrap-5.2.0-beta1-dist/bootstrap-5.2.0-beta1-dist/js/bootstrap.bundle.js" defer></script>
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+
+    <div class="all-of-header">
+        <div class="top-header">
+            <div class="container-fluid container-lg">
+                <div class="top-header-row">
+                    <div class="timing-and-email">
+                        <div class="timing me-sm-4">
+                            <i class="far fa-clock me-1"></i>
+                            <span> 10:00 AM To 5:00 PM</span>
+                        </div>
+                        <div class="email">
+                            <i class="far fa-envelope me-1"></i>
+                            <a href="#">support@website.com</a>
+                        </div>
+                    </div>
+                    <div class="phone-and-social-media-and-login">
+                        <div class="phone">
+                            <a href="#"><i class="fas fa-phone-alt me-1"></i>(007) 123 456 7890</a>
+                        </div>
+
+                        <div class="social-media ms-4 d-none d-sm-block">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-dribbble"></i>
+                            <i class="fab fa-vimeo-v"></i>
+                            <i class="fab fa-pinterest"></i>
+                            <i class="fab fa-behance"></i>
+                            <i class="fab fa-linkedin-in"></i>
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                        <div class="login ms-4">
+                            <a href="#"><i class="fas fa-lock me-1"></i>Login</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <header class="position-relative">
+            <a name="sub-menu-place" class="visually-hidden"></a>
+            <a name="sub-menu-place2" class="visually-hidden"></a>
+            <div class="container-fluid container-lg">
+                <div class="header-row d-flex">
+                    <div class="logo">
+                        <img src="img/logo-light.png.webp" alt="logo">
+                    </div>
+                    <div class="header-without-logo d-none d-lg-flex">
+                        <ul class="nav" id="nav-important">
+                            <nav>
+                                <li class="home">
+                                    <a href="#" class="color-white">HOME<i
+                                            class="fas fa-angle-down fa-indicator"></i></a>
+                                    <div class="sub-menu-home-container">
+                                        <ul class="sub-menu-home">
+                                            <li><a href="#">HOME 1</a></li>
+                                            <li><a href="#">HOME 2</a></li>
+                                            <li><a href="#">HOME 3</a></li>
+                                            <li><a href="#">HOME 5</a></li>
+                                            <li><a href="#">HOME 6</a></li>
+                                            <li><a href="#">HOME 7</a></li>
+                                            <li><a href="#">HOME 8</a></li>
+                                            <li><a href="#">HOME 9</a></li>
+                                            <li><a href="#">HOME 10</a></li>
+                                            <li><a href="#">Home INVENTORY</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="pages"><a href="#" class="color-white">PAGES</a></li>
+                                <li class="cars"><a href="#" class="color-white">CARS</a></li>
+                                <li class="car-deatailes"><a href="#" class="color-white">CAR DEATAILS</a></li>
+                                <li class="Shortcodes"><a href="#" class="color-white">SHORTCODES</a></li>
+                                <li class="blog"><a href="#" class="color-white">BLOG</a></li>
+                                <li class="shop"><a href="#" class="color-white">SHOP</a></li>
+                            </nav>
+                        </ul>
+                        <div class="basket-shop-and-search-and-add-car">
+                            <div class="basket-shop position-relative">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="number position-absolute translate-middle">0</span>
+                            </div>
+                            <div class="search">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="add-car">
+                                <a href="#">Add Car</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mobile-menu d-flex d-lg-none flex-column">
+                        <div class="mobile-menu-icon">
+                            <i class="fa fa-bars mobile-menu-icon"></i>
+                        </div>
+                        <div class="content-of-mobile-menu  visually-hidden transition">
+                            <ul class="primary-menu">
+
+                                <li class="home-mobile"><a href="#sub-menu-place">HOME <i
+                                            class="fas fa-angle-down fa-indicator"></i> </a>
+
+                                    <ul class="sub-menu-mobile transition">
+
+                                        <li><a href="#">HOME 1</a></li>
+                                        <li><a href="#">HOME 2</a></li>
+                                        <li><a href="#">HOME 3</a></li>
+                                        <li><a href="#">HOME 4</a></li>
+                                        <li><a href="#">HOME 5</a></li>
+                                        <li><a href="#">HOME 6</a></li>
+                                        <li><a href="#">HOME 7</a></li>
+                                        <li><a href="#">HOME 8</a></li>
+                                        <li><a href="#">HOME 9</a></li>
+                                        <li><a href="#">HOME 10</a></li>
+                                        <li><a href="#">HOME INVENTORY</a></li>
+
+                                    </ul>
+                                </li>
+                                <li class="pages-mobile"><a href="#">PAGES</a></li>
+                                <li class="cars"><a href="#">CARS</a></li>
+                                <li class="car-deatails-mobile"><a href="#">CAR DEATAILS</a></li>
+                                <li class="short-codes-mobile"><a href="#">SHORTCODES</a></li>
+                                <li class="blog-mobile"><a href="#">BLOG</a></li>
+                                <li class="shop-mobile"><a href="#">SHOP</a></li>
+                                <li class="add-car-mobile"><a href="#" class="justify-content-center add-car-not">Add
+                                        Car</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+    </div>
+    <section class="slide-show d-none d-sm-block">
+        <div class="container-fluid container-lg">
+            <div class="arrows">
+                <div class="left-arrow">
+                    <i class="fas fa-angle-left"></i>
+                </div>
+                <div class="right-arrow">
+                    <i class="fas fa-angle-right"></i>
+                </div>
+            </div>
+            <div class="images-of-slide-show">
+                <div class="hide">
+                    <img src="img/red-car.webp" class="transition" id="red-car">
+                </div>
+                <div class="hide2">
+                    <img src="img/blue-car.webp" class="transition" id="blue-car">
+                </div>
+            </div>
+            <!-- <div class="words-of-slide-show">
+                <span class="word-1">A</span>
+                <span class="word-2">B</span>
+            </div> -->
+        </div>
+    </section>
+    <section class="search-inventory">
+        <div class="container-fluid container-lg">
+            <div class="search-inventory-content shadow row">
+                <div class="search-inventory-select m-auto col-12 col-sm-8 col-md-12 col-xl-9 row">
+                    <div class="search-inventory-select-item m-auto col-6 me-md-auto col-sm-6 col-md-4">
+                        <span class="type-of-select">Select Year</span>
+                        <select name="year" class="w-100">
+                            <option>--select--</option>
+                            <option value="1998">1998</option>
+                            <option value="1998">2002</option>
+                            <option value="1998">2004</option>
+                            <option value="1998">2007</option>
+                            <option value="1998">2008</option>
+                            <option value="1998">2009</option>
+                            <option value="1998">2010</option>
+                            <option value="1998">2011</option>
+                            <option value="1998">2012</option>
+                            <option value="1998">2013</option>
+                            <option value="1998">2014</option>
+                            <option value="1998">2015</option>
+                            <option value="1998">2016</option>
+                            <option value="1998">2017</option>
+
+                        </select>
+                    </div>
+                    <div class="search-inventory-select-item m-auto col-6 me-md-auto col-sm-6 col-md-4">
+                        <span class="type-of-select">Select Brand</span>
+                        <select name="brand" class="w-100">
+                            <option>--select--</option>
+                            <option value="1998">Audi</option>
+                            <option value="1998">Bentley</option>
+                            <option value="1998">BMW</option>
+                            <option value="1998">Bugatti</option>
+                            <option value="1998">Cadillac</option>
+                            <option value="1998">Chevrolet</option>
+                            <option value="1998">Ferrari</option>
+                            <option value="1998">Ford</option>
+                            <option value="1998">Land Rover</option>
+                            <option value="1998">Lexus</option>
+                            <option value="1998">McLaren</option>
+                            <option value="1998">Mercedes-Benz</option>
+                            <option value="1998">Nissan</option>
+                            <option value="1998">Porsche</option>
+                            <option value="1998">Toyota</option>
+                            <option value="1998">Volkswagen</option>
+                        </select>
+                    </div>
+                    <div class="search-inventory-select-item m-auto col-6 me-md-auto col-sm-6 col-md-4">
+                        <span class="type-of-select">Select Model</span>
+                        <select name="model" class="w-100">
+                            <option>--select--</option>
+                            <option value="1998">458 Italia</option>
+                            <option value="1998">570GT</option>
+                            <option value="1998">911 Turbo Cabriolet</option>
+                            <option value="1998">A4</option>
+                            <option value="1998">A4 Prestige</option>
+                            <option value="1998">A7</option>
+                            <option value="1998">A7 3.0T Prestige quattro</option>
+                            <option value="1998">Bentayga</option>
+                            <option value="1998">C 63 AMG</option>
+                            <option value="1998">CLS</option>
+                            <option value="1998">CTS</option>
+                            <option value="1998">E 63 AMG S 4MATIC</option>
+                            <option value="1998">Edge Titanium</option>
+                            <option value="1998">Enzo</option>
+                            <option value="1998">Eos</option>
+                            <option value="1998">ES</option>
+                            <option value="1998">explorer</option>
+                            <option value="1998">F-150 Lariat</option>
+                            <option value="1998">Flying Spur</option>
+                            <option value="1998">Focus SEL</option>
+                            <option value="1998">Highlander</option>
+                            <option value="1998">JUKE</option>
+                            <option value="1998">M-Class</option>
+                            <option value="1998">M3</option>
+                            <option value="1998">M3 Base</option>
+                            <option value="1998">M6</option>
+                            <option value="1998">Mustang Deluxe</option>
+                            <option value="1998">Q3 2.0T Prestige</option>
+                            <option value="1998">Q7 3.0T Premium quattro</option>
+                            <option value="1998">R8</option>
+                            <option value="1998">Range Rover Evoque</option>
+                            <option value="1998">RC 350</option>
+                            <option value="1998">RX</option>
+                            <option value="1998">S 65 AMG</option>
+                            <option value="1998">SC</option>
+                            <option value="1998">SL-Class</option>
+                            <option value="1998">Suburban</option>
+                            <option value="1998">Tacoma</option>
+                            <option value="1998">Touareg</option>
+                            <option value="1998">Veyron</option>
+                            <option value="1998">X1</option>
+                            <option value="1998">x5-xdrive50i</option>
+                        </select>
+                    </div>
+                    <div class="search-inventory-select-item m-auto col-6 me-md-auto col-sm-6 col-md-4">
+                        <span class="type-of-select">Select Mileage</span>
+                        <select name="mileage" class="w-100">
+                            <option>--select--</option>
+                            <option value="1998">≤ 10000</option>
+                            <option value="1998">≤ 20000</option>
+                            <option value="1998">≤ 30000</option>
+                            <option value="1998">≤ 40000</option>
+                            <option value="1998">≤ 50000</option>
+                            <option value="1998">≤ 60000</option>
+                            <option value="1998">≤ 70000</option>
+                            <option value="1998">≤ 80000</option>
+                            <option value="1998">≤ 90000</option>
+                            <option value="1998">≤ 100000</option>
+                            <option value="1998">≤ 235000</option>
+                        </select>
+                    </div>
+                    <div class="search-inventory-select-item m-auto col-6 me-md-auto col-sm-6 col-md-4">
+                        <span class="type-of-select">Select Transmission</span>
+                        <select name="transmission" class="w-100">
+                            <option>--select--</option>
+                            <option value="1998">5-Speed Manual</option>
+                            <option value="1998">6-Speed Automatic</option>
+                            <option value="1998">6-Speed Automatic with Auto-Shift</option>
+                            <option value="1998">6-Speed Manual</option>
+                            <option value="1998">7-Speed Automatic</option>
+                            <option value="1998">8-Speed Automatic</option>
+                            <option value="1998">8-speed automatic w/OD and auto-manual</option>
+                            <option value="1998">Automanual</option>
+                            <option value="1998">Automatic</option>
+                            <option value="1998">Automatic with Tiptronic</option>
+                            <option value="1998">Manual</option>
+                        </select>
+                    </div>
+                    <div class="search-inventory-select-item m-auto col-6 me-md-auto col-sm-6 col-md-4">
+                        <span class="type-of-select">Select Condition</span>
+                        <select name="Condition" class="w-100">
+                            <option>--select--</option>
+                            <option value="1998">Certified</option>
+                            <option value="1998">New</option>
+                            <option value="1998">Used</option>
+                        </select>
+                    </div>
+                </div>
+                <div
+                    class="search-inventory-price m-auto col-10 col-sm-4 col-md-6 col-xl-3 justify-content-center justify-content-sm-end justify-content-md-center justify-content-xl-end mt-5 m-sm-auto mt-md-5 mb-xl-0">
+                    <a href="#">Search Inventory</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="welcome-to-our-website">
+        <div class="container-fluid container-lg">
+            <div class="welcome-to-our-website-content">
+                <div class="title-section">
+                    <span>Welcome to our website</span>
+                    <h1>Car Dealer</h1>
+                    <p>Car Dealer is the most enticing, creative, modern and multipurpose auto dealer Premium WordPress
+                        Theme. Suitable for any car dealer websites, business or corporate websites. The Theme has been
+                        Created especially for automotive dealers, car resellers, car service stations, mechanic
+                        workshop and auto motor retailers.</p>
+                </div>
+                <div class="welcome-to-our-website-content-row row mt-5 flex-wrap">
+                    <div class="welcome-to-our-website-content-card m-auto col-8 col-sm-6 col-md-4 col-xl-3 mt-5">
+                        <div class="welcome-to-our-website-card-image mb-3">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="welcome-to-our-website-card-item">
+                            <h4>ALL BRANDS</h4>
+                            <p>Galley simply dummy text lorem Ipsum is of the printin k a of type and</p>
+                        </div>
+                    </div>
+                    <div class="welcome-to-our-website-content-card m-auto col-8 col-sm-6 col-md-4 col-xl-3 mt-5">
+                        <div class="welcome-to-our-website-card-image mb-3">
+                            <i class="fab fa-rocketchat"></i>
+                        </div>
+                        <div class="welcome-to-our-website-card-item">
+                            <h4>FREE SUPPORT</h4>
+                            <p>Text of the printin lorem ipsum the is simply k a type text and galley of</p>
+                        </div>
+                    </div>
+                    <div class="welcome-to-our-website-content-card m-auto col-8 col-sm-6 col-md-4 col-xl-3 mt-5">
+                        <div class="welcome-to-our-website-card-image mb-3">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <div class="welcome-to-our-website-card-item">
+                            <h4>DEALERSHIP</h4>
+                            <p>Printin k a of type and lorem Ipsum is simply dummy text of the galley</p>
+                        </div>
+                    </div>
+                    <div class="welcome-to-our-website-content-card m-auto col-8 col-sm-6 col-md-4 col-xl-3 mt-5">
+                        <div class="welcome-to-our-website-card-image mb-3">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="welcome-to-our-website-card-item">
+                            <h4>AFFORDABLE</h4>
+                            <p>The printin k a galley Lorem Ipsum is type and simply dummy text of</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="Have-any-question d-flex justify-content-between align-items-center">
+            <div class="Have-any-question-image-left d-none d-md-block">
+                <img src="img/left-car-q.webp" class="img-fluid">
+            </div>
+            <div class="Have-any-question-main-content m-auto mb-5">
+                <img src="img/lady-img.webp">
+                <span class="my-3">Have any question ?</span>
+                <span id="red-number">(007) 123 456 7890</span>
+            </div>
+            <div class="Have-any-question-image-right d-none d-md-block">
+                <img src="img/right-car-q.webp" class="img-fluid">
+            </div>
+        </div>
+    </section>
+    <section class="feature-car">
+        <div class="container-fluid container-lg">
+            <div class="feature-car-content">
+                <div class="title-section mb-5">
+                    <span class="text-white">Check out our recent cars</span>
+                    <h2 class="color-white">Feature Car</h2>
+                </div>
+                <div class="feature-car-row row flex-nowrap">
+                    <div class="button-prev" data-num=-1>
+                        <i class="fas fa-angle-left shadow"></i>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>55349</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>55349</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>55349</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>55349</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>55349</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>55349</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>55349</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/car-3.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2013</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>67449</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2013 Volkswagen Eos</a>
+                            <span class="price-of-feature-car">$18,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/car-4.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2013</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>75449</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2013 Toyota Tacoma</a>
+                            <span class="price-of-feature-car">$23,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/car-1.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2012</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>95440</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feature-car-card-item">
+                            <a href="#">2012 Mercedes-Benz</a>
+                            <span class="price-of-feature-car">$22,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/car-1.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2012</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>35169</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2012 Mercedes-Benz</a>
+                            <span class="price-of-feature-car">$22,900.00</span>
+                        </div>
+                    </div>
+                    <div class="feature-car-card col-12 col-sm-6 col-md-4 col-lg-3 m-auto">
+                        <div class="feature-car-card-image">
+                            <img src="img/img-car2.webp">
+                            <div class="feature-car-card-info">
+                                <div class="year">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>2011</span>
+                                </div>
+                                <div class="mile">
+                                    <i class="fas fa-gas-pump"></i>
+                                    <span>75449</span>
+                                </div>
+                            </div>
+                            <div class="feature-car-card-actions">
+                                <div class="feature-car-card-actions-container">
+                                    <i class="fas fa-link" title="View"></i>
+                                    <i class="fas fa-exchange-alt mx-4" title="Compare"></i>
+                                    <i class="fas fa-expand" title="Gallery"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-car-card-item">
+                            <a href="#">2011 Lexus RX</a>
+                            <span class="price-of-feature-car">$19,900.00</span>
+                        </div>
+                    </div>
+
+                    <div class="button-next" data-num=1>
+                        <i class="fas fa-angle-right shadow"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="boxster-banner">
+        <div class="boxster-banner-image d-none d-lg-block">
+            <img src="img/box-banner.webp" height="300px">
+        </div>
+        <div class="boxster-banner-main-content m-auto">
+            <h3>boxster</h3>
+            <span>Get the Porsche You always Wanted</span>
+            <span class="red-number-price">$450</span>
+            <span>per month</span>
+            <a href="#">READ MORE</a>
+        </div>
+    </section>
+    <section class="latest-news">
+        <div class="container">
+            <div class="title-section">
+                <span class="color-main">Read our latest news</span>
+                <h2 class="color-white">Latest News</h2>
+            </div>
+            <div class="latest-news-content  row">
+                <div class="latest-news-image p-0 col-12 col-md-6">
+                    <img src="img/car-img-red-Lnews.webp" class="img-fluid">
+                </div>
+                <div class="latest-news-main-content mt-5 mt-md-0 col-12 col-md-6">
+                    <h4>BUY YOUR DREAM CAR</h4>
+                    <span class="color-2">May 17, 2021 |</span>
+                    <span class="color-main">post by CarDealer</span>
+                    <p>Proin gravida nibh lorem ipsum dolor sit amet of Lorem Ipsum. vel velit auctor aliquet. Aenean
+                        sollicitudin, lorem quis</p>
+                    <a href="#" class="read-more mt-4">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="promotional-video">
+        <div class="container-fluid container">
+            <div class="promotional-video-content">
+                <div class="promotional-video-title m-auto col-12 col-md-8 col-lg-6">
+                    <h3>Want to know more about us? Play our promotional video now!</h3>
+                </div>
+                <div class="video">
+                    <div class="video-image">
+                        <img src="img/shake-hand.webp">
+                        <div class="button-play">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="promotional-video-row">
+
+            <div class="promotional-video-row-container row">
+                <div class="promotional-video-column my-4 m-auto col-sm-6 col-md-4 col-lg-3">
+                    <i class="fas fa-car"></i>
+                    <h6 class="my-3">Vehicles In Stock</h6>
+                    <span class="number">3968</span>
+                </div>
+                <div class="promotional-video-column my-4 m-auto col-sm-6 col-md-4 col-lg-3">
+                    <i class="fas fa-comment"></i>
+                    <h6 class="my-3">Dealer Reviews</h6>
+                    <span class="number">5568</span>
+                </div>
+                <div class="promotional-video-column my-4 m-auto col-sm-6 col-md-4 col-lg-3">
+                    <i class="fas fa-smile"></i>
+                    <h6 class="my-3">Happy Customers</h6>
+                    <span class="number">8908</span>
+                </div>
+                <div class="promotional-video-column my-4 m-auto col-sm-6 col-md-4  col-lg-3">
+                    <i class="fas fa-medal"></i>
+                    <h6 class="my-3">Awards</h6>
+                    <span class="number">9968</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="our-testimonial">
+        <div class="container-fluid container">
+            <div class="our-testimonial-content">
+                <div class="title-section pt-5 mb-5">
+                    <span class="color-main">What Our Happy Clients say about us</span>
+                    <h2 class="color-white text-uppercase">our Testimonial</h2>
+                </div>
+                <div class="our-testimonial-row row">
+                    <div class="our-testimonial-card mt-5 m-auto col-10 col-sm-9 col-md-6  col-lg-4">
+                        <div class="our-testimonial-card-image">
+                            <img src="img/redol.webp">
+                        </div>
+                        <div class="our-testimonial-card-item">
+                            <img src="img/lop.webp" class="person">
+                            <h6 class="name">Michael bean</h6>
+                            <span>Auto Dealer</span>
+                            <p>The first thing to remember about success is that it is a process – nothing more, nothing
+                                less. There is really no magic to it and it’s not reserved only for a select</p>
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                    <div class="our-testimonial-card mt-5 m-auto col-10 col-sm-9 col-md-6  col-lg-4">
+                        <div class="our-testimonial-card-image d-block">
+                            <img src="img/black-j.webp">
+                        </div>
+                        <div class="our-testimonial-card-item">
+                            <img src="img/plo.webp" class="person">
+                            <h6 class="name">Michael bean</h6>
+                            <span>Auto Dealer</span>
+                            <p>The first thing to remember about success is that it is a process – nothing more, nothing
+                                less. There is really no magic to it and it’s not reserved only for a select</p>
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                    <div class="our-testimonial-card mt-5 m-auto col-10 col-sm-9 col-md-6  col-lg-4">
+                        <div class="our-testimonial-card-image d-block">
+                            <img src="img/blue-lo.webp">
+                        </div>
+                        <div class="our-testimonial-card-item">
+                            <img src="img/lare.webp" class="person">
+                            <h6 class="name">Michael bean</h6>
+                            <span>Auto Dealer</span>
+                            <p>The first thing to remember about success is that it is a process – nothing more, nothing
+                                less. There is really no magic to it and it’s not reserved only for a select</p>
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container-fluid container-lg">
+            <div class="footer-social-media">
+                <div class="footer-social-media-item">
+                    <a href="#">facebook<i class="fab fa-facebook"></i> </a>
+                    <a href="#">Twitter<i class="fab fa-twitter"></i> </a>
+                    <a href="#">Vimeo<i class="fab fa-vimeo"></i> </a>
+                    <a href="#">Pinterest<i class="fab fa-pinterest"></i> </a>
+                    <a href="#">Linkedin<i class="fab fa-linkedin"></i> </a>
+                </div>
+            </div>
+            <div class="main-content-footer row">
+                <ul class="col-10 mx-auto col-sm-6 col-md-4 col-lg-3">
+                    <li><p>We provide everything you need to build an amazing dealership website developed especially for car sellers dealers or auto motor retailers.</p></li>
+                    <li><i class="fa fa-map-marker"></i><span>220E Front St. Burlington NC 27215</span></li>
+                    <li><i class="fa fa-phone"></i><span>(007) 123 456 7890</span></li>
+                    <li><i class="fa fa-envelope"></i><span>support@example.com</span></li>
+                </ul>
+                <ul class="col-10 mx-auto col-sm-6 col-md-4 col-lg-3">
+                    <li class="title-footer"><h6>Useful Links</h6></li>
+                    <li><i class="fa fa-angle-double-right"></i><a href="#"> Change Oil and Filter</a></li>
+                    <li><i class="fa fa-angle-double-right"></i><a href="#"> Brake Pads Replacement</a></li>
+                    <li><i class="fa fa-angle-double-right"></i><a href="#"> Timing Belt Replacement</a></li>
+                    <li><i class="fa fa-angle-double-right"></i><a href="#"> Pre-purchase Car Inspection</a></li>
+                    <li><i class="fa fa-angle-double-right"></i><a href="#"> Starter Replacement</a></li>
+                </ul>
+                <ul class="recent-posts col-10 mx-auto col-sm-6 col-md-4 col-lg-3">
+                    <li class="title-footer"><h6>recent posts</h6></li>
+                    <li class="recent-post">
+                        <img src="img/oik.webp">
+                        <div class="recent-post-item">
+                            <a href="#">Buy your dream car</a>
+                            <span class="recent-post-date"><i class="fas fa-calendar-alt"></i>May 17, 2021</span>
+                        </div>
+                    </li>
+                    <li class="recent-post">
+                        <img src="img/blue-p.webp">
+                        <div class="recent-post-item">
+                            <a href="#">Does Your Life Lack Meaning</a>
+                            <span class="recent-post-date"><i class="fas fa-calendar-alt"></i>May 17, 2021</span>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="news-letter col-10 mx-auto col-sm-6 col-md-6 col-lg-3">
+                    <li class="title-footer"><h6>subscribe Our Newsletter </h6></li>
+                    <li><p>Keep up on our always evolving products features and technology. Enter your e-mail and subscribe to our newsletter.</p></li>
+                    <li class="news-letter-form">
+                        <form>
+                            <input type="email" placeholder="Enter Your Email" class="col-md-10 col-lg-12">
+                            <a href="#" class="subscribe">subscribe</a>
+                        </form>
+                    </li>
+                </ul> 
+                <div class="denial-question-footer col-12 col-md-6 col-lg-12 m-auto  row">
+                    <div class="denial-question-footer-column col-12 col-md-12 col-lg-6  row" id="denial-question-footer-column-one">
+                        <div class="denial-question-box-content col-12 col-xl-8">
+                            <div class="title-footer"><h6>ARE YOU LOOKING FOR A CAR?</h6></div>
+                            <p>Search Our Inventory With Thousands Of Cars And More Cars Are Adding On Daily Basis</p>
+                        </div>
+                        <div class="denial-question-box-link col-12 col-xl-4">
+                            <a href="#">read more</a>
+                        </div>
+                    </div>
+                    <div class="denial-question-footer-column col-12 col-md-12 col-lg-6  row">
+                        <div class="denial-question-box-content col-12 col-xl-8">
+                            <div class="title-footer"><h6>DO YOU WANT TO SELL A CAR?</h6></div>
+                            <p class="shadow">Search Our Inventory With Thousands Of Cars And More Cars Are Adding On Daily Basis</p>
+                        </div>
+                        <div class="denial-question-box-link col-12 col-xl-4">
+                            <a href="#">read more</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <div class="fix-object unvisible" title="Go Up!!!">
+        <a href="#"><img src="img/fix-object.png" class="main-car-image"></a>
+        <a href="#"><img src="img/shine.png" class="light-car"></a>
+    </div>
+</body>
+
+</html>

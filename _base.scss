@@ -1,0 +1,39 @@
+$color-main:#DD2B2E !important;
+// $color-main:#cc0a8b !important;
+$color-2:#363636 !important;
+$colo-white:white !important;
+$color-main-light:#dd2b2e54 !important;
+$color-mobile-gray:#323232 !important;
+$color-text-color:#999999 !important;
+$color-white:white !important;
+
+
+@mixin flex-sb {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin flex ($align-items,$justify-content) {
+    display: flex;
+    align-items:$align-items;
+    justify-content:$justify-content;
+}
+
+
+.color-of-a-sticky-header{
+    color: #363636 !important;
+}
+
+
+@keyframes right0Car{
+    to{
+        right: 0 !important;
+    }
+}
+
+@keyframes left0Car{
+    to{
+        left: 0 !important;
+    }
+}
